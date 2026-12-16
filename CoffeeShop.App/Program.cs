@@ -11,6 +11,7 @@ namespace CoffeeShop.App
             CoffeeShopService shop = new CoffeeShopService(menu, new ConsolePaymentProcessor());
 
             Console.WriteLine("=== Coffee Shop (after refactoring) ===");
+            Console.WriteLine(menu.Describe());
             shop.ProcessOrder(new Order("Ali", wantsCoffee: true, wantsSandwich: true));
             Console.WriteLine();
 

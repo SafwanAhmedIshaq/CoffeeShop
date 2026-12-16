@@ -26,6 +26,13 @@ namespace CoffeeShop.Core
             return _prices[item];
         }
 
+        // New feature: readable menu for the customer
+        public string Describe()
+        {
+            return "MENU: Coffee = Rs. " + GetPrice(MenuItemType.Coffee)
+                 + " | Sandwich = Rs. " + GetPrice(MenuItemType.Sandwich);
+        }
+
         public void UpdatePrice(MenuItemType item, double newPrice)
         {
             if (newPrice < 0)
